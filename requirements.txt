@@ -1,0 +1,26 @@
+# Data Engineering
+pandas
+numpy
+sqlalchemy
+psycopg[binary]
+
+# Data Science and Data Mining
+scipy
+scikit-learn
+matplotlib
+seaborn
+
+# Notebooks
+jupyterlab
+ipykernel
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# Testing and code quality
+pytest
+httpx
+ruff
